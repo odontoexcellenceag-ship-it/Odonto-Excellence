@@ -1,0 +1,160 @@
+{
+ "fuso": "America/Sao_Paulo",
+ "regras": "Publicar só itens com status aprovado e publicado_em vazio, na data de hoje (fuso America/Sao_Paulo). Nunca alterar legenda, imagem ou data. Se falhar, parar e avisar; não tentar de novo.",
+ "itens": [
+  {
+   "id": "feed-2026-12-21",
+   "data": "2026-12-21",
+   "hora": "12:00",
+   "tipo": "feed",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/feed/2026-12-21.jpg",
+   "legenda": "O dente doeu a semana toda e de repente parou. Ufa? Nem sempre. ⚠️\n\nA dor pode sumir enquanto o problema continua. Antes das festas e das férias, vale conferir.\n\nToque no botão do WhatsApp, escreva DENTE e agende sua avaliação.\n\n#ceilandia #dentistaceilandia #dordedente #prevencao #saudebucal\n\nOdonto Excellence Ceilândia · CRO-DF-EPAO 3600 · RT: Gabriel de Oliveira, CRO-DF-CD 15905 · QNM 21, conjunto B, loja 24 · (61) 99184-3478",
+   "alt": "Arte: O dente parou de doer?",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "feed-2026-12-22",
+   "data": "2026-12-22",
+   "hora": "12:00",
+   "tipo": "feed",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/feed/2026-12-22.jpg",
+   "legenda": "5 erros que muita gente comete ao escovar: 🪥\n\n1. Escovar com força demais\n2. Usar escova velha (trocar a cada 3 meses)\n3. Pular o fio dental\n4. Escovar por menos de 2 minutos\n5. Esquecer a língua\n\nQuantos você comete? Responda com o número. Com gengiva sangrando ou dente sensível, toque no botão do WhatsApp, escreva ESCOVA e agende sua avaliação. Salva e manda para alguém.\n\n#ceilandia #dentistaceilandia #escovacao #fiodental #saudebucal\n\nOdonto Excellence Ceilândia · CRO-DF-EPAO 3600 · RT: Gabriel de Oliveira, CRO-DF-CD 15905 · QNM 21, conjunto B, loja 24 · (61) 99184-3478",
+   "alt": "Arte: 5 erros na escovação",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "feed-2026-12-23",
+   "data": "2026-12-23",
+   "hora": "12:00",
+   "tipo": "feed",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/feed/2026-12-23.jpg",
+   "legenda": "Há quanto tempo você não revisa a sua prótese? 🦷\n\nCom o tempo a boca muda e a prótese pode ficar frouxa, machucar ou atrapalhar a mastigação.\n\nSe isso acontece com você ou com alguém da família, toque no botão do WhatsApp, escreva PRÓTESE e agende uma avaliação. Marque quem usa prótese.\n\n#ceilandia #ceilandiasul #dentistaceilandia #protese #saudebucal\n\nOdonto Excellence Ceilândia · CRO-DF-EPAO 3600 · RT: Gabriel de Oliveira, CRO-DF-CD 15905 · QNM 21, conjunto B, loja 24 · (61) 99184-3478",
+   "alt": "Arte: Sua prótese ainda está firme?",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "feed-2026-12-24",
+   "data": "2026-12-24",
+   "hora": "12:00",
+   "tipo": "feed",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/feed/2026-12-24.jpg",
+   "legenda": "Ceia é para aproveitar, e os dentes também merecem cuidado. 🎄\n\nDoces e bebidas açucaradas por muitas horas deixam os dentes mais tempo em contato com o açúcar. Água e escovação depois ajudam.\n\nDor ou sensibilidade nas festas? Estamos em recesso de 24 a 27/12 e respondemos a partir de segunda, 28/12. Toque no botão do WhatsApp e escreva CEIA.\n\n#ceilandia #dentistaceilandia #natal #saudebucal #ceia\n\nOdonto Excellence Ceilândia · CRO-DF-EPAO 3600 · RT: Gabriel de Oliveira, CRO-DF-CD 15905 · QNM 21, conjunto B, loja 24 · (61) 99184-3478",
+   "alt": "Arte: Ceia sem susto para os dentes",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "feed-2026-12-25",
+   "data": "2026-12-25",
+   "hora": "12:00",
+   "tipo": "feed",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/feed/2026-12-25.jpg",
+   "legenda": "Feliz Natal! 🎄\n\nQue o seu sorriso e o de quem você ama estejam em paz neste dia. A equipe da Odonto Excellence Ceilândia agradece a confiança em 2026. Voltamos a atender na segunda, 28/12.\n\n#ceilandia #feliznatal #dentistaceilandia\n\nOdonto Excellence Ceilândia · CRO-DF-EPAO 3600 · RT: Gabriel de Oliveira, CRO-DF-CD 15905 · QNM 21, conjunto B, loja 24 · (61) 99184-3478",
+   "alt": "Arte: Feliz Natal",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "feed-2026-12-26",
+   "data": "2026-12-26",
+   "hora": "12:00",
+   "tipo": "feed",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/feed/2026-12-26.jpg",
+   "legenda": "Sorvete ou bebida gelada faz o seu dente reclamar? 🍦\n\nSensibilidade ao frio pode ter várias causas, como gengiva retraída ou desgaste do dente. Só a avaliação mostra qual é a sua.\n\nToque no botão do WhatsApp, escreva GELADO e deixe sua mensagem: respondemos a partir de segunda, 28/12. Marque quem faz careta no sorvete.\n\n#ceilandia #ceilandiasul #dentistaceilandia #sensibilidade #saudebucal\n\nOdonto Excellence Ceilândia · CRO-DF-EPAO 3600 · RT: Gabriel de Oliveira, CRO-DF-CD 15905 · QNM 21, conjunto B, loja 24 · (61) 99184-3478",
+   "alt": "Arte: Sorvete e dente sensível?",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "feed-2026-12-27",
+   "data": "2026-12-27",
+   "hora": "12:00",
+   "tipo": "feed",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/feed/2026-12-27.jpg",
+   "legenda": "Se você usasse aparelho, qual cor escolheria? 🌈\n\nComente: A colorida ou B discreta. Adultos também podem usar aparelho, e a indicação depende de avaliação.\n\nQuer saber se é o seu caso? Toque no botão do WhatsApp e escreva APARELHO. Respondemos a partir de segunda, 28/12.\n\n#ceilandia #ceilandiasul #dentistaceilandia #aparelho #ortodontia\n\nOdonto Excellence Ceilândia · CRO-DF-EPAO 3600 · RT: Gabriel de Oliveira, CRO-DF-CD 15905 · QNM 21, conjunto B, loja 24 · (61) 99184-3478",
+   "alt": "Arte: Qual cor de aparelho você escolheria?",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "story-2026-12-21",
+   "data": "2026-12-21",
+   "hora": "18:30",
+   "tipo": "story",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-21.jpg",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "story-2026-12-22",
+   "data": "2026-12-22",
+   "hora": "18:30",
+   "tipo": "story",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-22.jpg",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "story-2026-12-23",
+   "data": "2026-12-23",
+   "hora": "18:30",
+   "tipo": "story",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-23.jpg",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "story-2026-12-24",
+   "data": "2026-12-24",
+   "hora": "18:30",
+   "tipo": "story",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-24.jpg",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "story-2026-12-25",
+   "data": "2026-12-25",
+   "hora": "18:30",
+   "tipo": "story",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-25.jpg",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "story-2026-12-26",
+   "data": "2026-12-26",
+   "hora": "18:30",
+   "tipo": "story",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-26.jpg",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "story-2026-12-27",
+   "data": "2026-12-27",
+   "hora": "18:30",
+   "tipo": "story",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-27.jpg",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
+  }
+ ]
+}
