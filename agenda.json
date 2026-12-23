@@ -448,9 +448,9 @@
    "hora": "18:10",
    "tipo": "story",
    "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-23-aviso2.jpg",
-   "status": "aprovado",
-   "publicado_em": null,
-   "media_id": null
+   "status": "publicado",
+   "publicado_em": "2026-12-23 18:10",
+   "media_id": "18121515014582872"
   }
  ]
 }
