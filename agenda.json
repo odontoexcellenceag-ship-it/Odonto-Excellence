@@ -441,6 +441,16 @@
    "status": "aprovado",
    "publicado_em": null,
    "media_id": null
+  },
+  {
+   "id": "story-2026-12-23-aviso2",
+   "data": "2026-12-23",
+   "hora": "18:10",
+   "tipo": "story",
+   "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-23-aviso2.jpg",
+   "status": "aprovado",
+   "publicado_em": null,
+   "media_id": null
   }
  ]
 }
