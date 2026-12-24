@@ -122,9 +122,9 @@
    "hora": "18:30",
    "tipo": "story",
    "imagem": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/odonto-excellence/main/stories/2026-12-24.jpg",
-   "status": "aprovado",
-   "publicado_em": null,
-   "media_id": null
+   "status": "publicado",
+   "publicado_em": "2026-12-24T18:38:00-03:00",
+   "media_id": "18121931393140432"
   },
   {
    "id": "story-2026-12-25",
